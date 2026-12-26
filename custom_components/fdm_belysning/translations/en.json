@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FdM Belysning",
+        "description": "Add the lighting controller. Lights are not changed until you enable and save a program on an FdM card."
+      }
+    },
+    "abort": {"single_instance_allowed": "FdM Belysning is already installed."}
+  }
+}

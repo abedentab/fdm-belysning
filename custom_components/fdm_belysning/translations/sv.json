@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FdM Belysning",
+        "description": "Lägg till styrningen. Inga lampor ändras förrän du aktiverar och sparar ett program på ett FdM-kort."
+      }
+    },
+    "abort": {"single_instance_allowed": "FdM Belysning finns redan."}
+  }
+}
