@@ -24,7 +24,7 @@ from .plan import UTC, civil, local_time, match, next_event, resume_time, wall_t
 DOMAIN = "fdm_belysning"
 LOG = logging.getLogger(__name__)
 CARD_PATH = "/fdm_belysning/fdm-belysning.js"
-CARD_URL = f"{CARD_PATH}?v=1.0.1"
+CARD_URL = f"{CARD_PATH}?v=1.0.2"
 LIGHT = vol.All(cv.entity_id, vol.Match(r"^light\.[a-z0-9_]{1,220}$"))
 SOURCE = vol.All(cv.entity_id, vol.Match(r"^(binary_sensor|light|switch|input_boolean)\.[a-z0-9_]+$"))
 ACTION = vol.In(("on", "off"))
